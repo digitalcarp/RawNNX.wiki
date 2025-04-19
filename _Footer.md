@@ -1,0 +1,1 @@
+Users are solely responsible for ensuring that any machine learning models, pre-trained models, training data, and dependencies align with their intended usage.
